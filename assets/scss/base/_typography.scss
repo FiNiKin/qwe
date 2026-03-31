@@ -1,0 +1,38 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/placeholders" as *;
+
+body {
+  @extend %text-base;
+  font-family: $font-family-base;
+  color: $color-black;
+  background: $color-white;
+}
+
+.zagolovok {
+  font-family: $font-family-base;
+  font-size: 4vw;
+  font-weight: 700;
+  position: relative;
+  z-index: 1;
+}
+
+.txt {
+  font-family: $font-family-base;
+  font-size: 1.2vw;
+  font-weight: 400;
+  position: relative;
+  z-index: 1;
+}
+
+.team {
+  font-family: $font-family-base;
+  font-size: 4vw;
+  font-weight: 800;
+  position: relative;
+  z-index: 1;
+}
+
+.fi { font-family: $font-family-base; font-size: 1.1vw; font-weight: 800; }
+.bio { font-family: $font-family-base; font-size: 0.9375rem; font-weight: 600; color: $color-bio; }
+.stat { font-family: $font-family-base; font-size: 2.75rem; }
+.statis { font-family: $font-family-base; color: $color-statis; font-size: 1.5rem; }

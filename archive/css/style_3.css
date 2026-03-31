@@ -1,0 +1,230 @@
+/* ===== СБРОС СТИЛЕЙ ===== */
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ===== ОСНОВНЫЕ СТИЛИ ===== */
+body {
+    font-family: "Oswald", sans-serif;
+    line-height: 1.6;
+}
+
+/* ===== НАВИГАЦИЯ ===== */
+header {
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    z-index: 1;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    padding-top: 50px;
+    padding-left: 100px;
+    width: 7%;
+    height: 7%;
+}
+
+nav {
+    margin-left: auto;
+    padding-left: 20px;
+    display: flex;
+    gap: 45px;
+    align-items: center;
+}
+
+.nav_text {
+    font-family: "Oswald", sans-serif;
+    font-size: 1.2vw;
+    font-weight: 600;
+    transition: color 0.5s ease;
+}
+
+.nav_text:hover {
+    color: #FF0000;
+}
+
+.launge {
+    font-size: 2vw;
+    display: flex;
+    align-items: center;
+    font-family: "Oswald", sans-serif;
+    background-color: #CE0002;
+    padding: 45px;
+    color: white;
+    transition: background-color 0.5s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.launge:hover {
+    background-color: #FE0002;
+}
+
+/* ===== ИНДИКАТОРЫ СТРАНИЦ ===== */
+.page-indicator {
+    position: fixed;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 10;
+}
+
+.page-indicator .dot {
+    width: 14px;
+    height: 14px;
+    background: rgb(187, 187, 187);
+    border-radius: 4px;
+    position: relative;
+    transition: all 0.3s ease;
+    z-index: 10;
+}
+
+.page-indicator .dot.active {
+    background: #ce0002;
+}
+
+.page-indicator .dot.active::after {
+    content: attr(data-label);
+    position: absolute;
+    right: 120%;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #ce0002;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+    font-size: 12px;
+    z-index: 10;
+}
+
+/* ===== ФОНОВЫЕ БЛОКИ ===== */
+.yellow_block_twoo {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 55%;
+    height: 98%;
+    background: #ffe500;
+    z-index: 0;
+}
+
+/* ===== СОЦИАЛЬНЫЕ СЕТИ ===== */
+.icons {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    position: relative;
+    z-index: 1;
+}
+
+.icon {
+    width: 32px;
+    height: 32px;
+    transition: transform 0.3s ease;
+}
+
+.icon:hover {
+    transform: scale(1.1);
+}
+
+/* ===== ЗАГОЛОВКИ И ТЕКСТ ===== */
+.team {
+    font-family: "Oswald", sans-serif;
+    position: relative;
+    z-index: 1;
+    font-size: 4vw;
+    font-weight: 800;
+}
+
+.fi {
+    font-family: "Oswald", sans-serif;
+    font-size: 1.1vw;
+    font-weight: 800;
+}
+
+.bio {
+    font-family: "Oswald", sans-serif;
+    font-size: 0.7vw;
+    font-weight: 600;
+    color: #737373;
+}
+
+/* ===== КОМАНДА ===== */
+.my_team {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 100px;
+    margin-top: 45px;
+}
+
+.main_two {
+    display: flex;
+    align-items: center;
+    padding-top: 50px;
+    margin-left: 90px;
+    margin-bottom: 150px;
+}
+
+.mainis {
+    margin-left: 100px;
+    width: 100%;
+}
+
+.human {
+    width: 80%;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+.human:hover {
+    transform: scale(1.05);
+}
+
+/* ===== АДАПТИВНОСТЬ ===== */
+@media (max-width: 768px) {
+    .team {
+        font-size: 6vw;
+    }
+    
+    .fi {
+        font-size: 2vw;
+    }
+    
+    .bio {
+        font-size: 1.2vw;
+    }
+    
+    .nav_text {
+        font-size: 2vw;
+    }
+    
+    .main_two {
+        flex-direction: column;
+        margin-left: 20px;
+        text-align: center;
+    }
+    
+    .mainis {
+        margin-left: 0;
+        margin-top: 20px;
+    }
+    
+    .my_team {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 30px;
+    }
+}

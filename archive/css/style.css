@@ -1,0 +1,127 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+a{
+    text-decoration: none;
+}
+section{
+    width: 100%;
+    height: 150%;
+}
+.nav_text{
+    font-family: "Oswald";
+    font-size: 1.2vw;
+    font-family: 600;
+    transition: 0.5s;
+}
+.nav_text:hover{
+    color: #FF0000;
+    transition: 0.5s;
+}
+.launge{
+    font-size: 2vw;
+    display: flex;
+    align-items: center;
+    font-family: "Oswald";
+    background-color: #CE0002;
+    padding: 45px;
+
+    color: white;
+        transition: 0.5s;
+}
+.launge:hover{
+    background-color: #FE0002;
+        transition: 0.5s;
+}
+nav{
+    margin-left: auto;
+    padding-left: 20px;
+    display: flex;
+    gap: 45px;
+    align-items: center;
+    
+
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    z-index: 1
+}
+.logo{
+    display: flex;
+    flex-direction: column;
+    padding-top: 50px;
+    padding-left: 100px;
+    width: 7%;
+    height: 7%;
+}
+.yellow_block {
+  position: absolute;
+  top: 0px;      
+  right: 0;
+  width: 55%;
+  height: 120%;
+  background: #ffe500;
+  z-index: 0;     
+}
+.main{
+    position: relative;
+    z-index: 1
+}
+.main_text{
+    font-family: "Oswald";
+    font-weight: 700;
+    font-size: 4vw;
+    padding-left: 100px;
+    margin-top: 120px;
+}
+.unicorn{
+    width: 40%;
+margin-left: auto;    
+
+}
+.main{
+    display: flex;
+}
+.icons{
+    margin-top: 80px;
+display: flex;
+flex-direction: column;
+gap: 20px;
+padding-left: 100px;
+    width: 4%;
+}
+
+.more_info{
+    background-color: #FF0000;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+
+
+}
+.ideas_text{
+    font-size: 1.7vw;
+    font-family: 'Oswald';
+    font-weight: 400;
+}
+.more_info_text{
+    color: white;
+    font-family: "Oswald";
+    font-size: 1.5vw;
+    
+}
+.ewq{
+    display: flex;
+    flex-direction: row;
+}
+.qwe{
+    margin-top: 109px;
+    display: flex;
+    flex-direction: row;
+    gap: 66px;
+    padding-left: 95px;
+    align-items: center;
+}

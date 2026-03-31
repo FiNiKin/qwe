@@ -1,0 +1,250 @@
+/* ===== СБРОС СТИЛЕЙ ===== */
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ===== ОСНОВНЫЕ СТИЛИ ===== */
+body {
+    font-family: "Oswald", sans-serif;
+    line-height: 1.6;
+}
+
+/* ===== НАВИГАЦИЯ ===== */
+header {
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    z-index: 1;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    padding-top: 50px;
+    padding-left: 100px;
+    width: 7%;
+    height: 7%;
+}
+
+nav {
+    margin-left: auto;
+    padding-left: 20px;
+    display: flex;
+    gap: 45px;
+    align-items: center;
+}
+
+.nav_text {
+    font-family: "Oswald", sans-serif;
+    font-size: 1.2vw;
+    font-weight: 600;
+    transition: color 0.5s ease;
+}
+
+.nav_text:hover {
+    color: #FF0000;
+}
+
+.launge {
+    font-size: 2vw;
+    display: flex;
+    align-items: center;
+    font-family: "Oswald", sans-serif;
+    background-color: #CE0002;
+    padding: 45px;
+    color: white;
+    transition: background-color 0.5s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.launge:hover {
+    background-color: #FE0002;
+}
+
+/* ===== ФОНОВЫЕ БЛОКИ ===== */
+#games {
+    position: relative;
+    overflow: hidden;
+}
+
+.grey_block {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 40%;
+    height: 100%;
+    background: #D3D1E9;
+    z-index: 0;
+}
+
+/* ===== ИНДИКАТОРЫ СТРАНИЦ ===== */
+.page-indicator {
+    position: fixed;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 10;
+}
+
+.page-indicator .dot {
+    width: 14px;
+    height: 14px;
+    background: rgb(187, 187, 187);
+    border-radius: 4px;
+    position: relative;
+    transition: all 0.3s ease;
+    z-index: 10;
+}
+
+.page-indicator .dot.active {
+    background: #ce0002;
+}
+
+.page-indicator .dot.active::after {
+    content: attr(data-label);
+    position: absolute;
+    right: 120%;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #ce0002;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+    font-size: 12px;
+    z-index: 10;
+}
+
+/* ===== ОСНОВНОЙ КОНТЕНТ ===== */
+.main {
+    display: flex;
+    align-items: center;
+    margin-left: 90px;
+}
+
+.main_txt {
+    margin-left: 65px;
+}
+
+/* ===== ЗАГОЛОВКИ И ТЕКСТ ===== */
+.zagolovok {
+    font-family: "Oswald", sans-serif;
+    font-size: 4vw;
+    position: relative;
+    z-index: 1;
+    font-weight: 700;
+}
+
+.txt {
+    font-family: "Oswald", sans-serif;
+    font-size: 1.2vw;
+    font-weight: 400;
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== СОЦИАЛЬНЫЕ СЕТИ ===== */
+.icons {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    position: fixed;
+    z-index: 1;
+}
+
+.icon {
+    width: 32px;
+    height: 32px;
+    transition: transform 0.3s ease;
+}
+
+.icon:hover {
+    transform: scale(1.1);
+}
+
+/* ===== ИЗОБРАЖЕНИЯ ===== */
+.hero {
+    position: relative;
+    z-index: 1;
+    margin-left: 25%;
+    width: 20%;
+    transition: transform 0.3s ease;
+}
+
+.hero:hover {
+    transform: scale(1.05);
+}
+
+/* ===== КНОПКИ ===== */
+.button_wathing {
+    z-index: 1;
+    position: relative;
+    margin-top: 20px;
+}
+
+.wathing {
+    background-color: #CE0002;
+    padding: 3%;
+    font-family: "Oswald", sans-serif;
+    color: white;
+    font-size: 1.2vw;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.wathing:hover {
+    background-color: #FE0002;
+}
+
+.arrow {
+    width: 4%;
+    transition: transform 0.3s ease;
+}
+
+.wathing:hover .arrow {
+    transform: translateX(5px);
+}
+
+/* ===== АДАПТИВНОСТЬ ===== */
+@media (max-width: 768px) {
+    .zagolovok {
+        font-size: 6vw;
+    }
+    
+    .txt {
+        font-size: 2vw;
+    }
+    
+    .nav_text {
+        font-size: 2vw;
+    }
+    
+    .main {
+        flex-direction: column;
+        margin-left: 20px;
+        text-align: center;
+    }
+    
+    .main_txt {
+        margin-left: 0;
+        margin-top: 20px;
+    }
+    
+    .hero {
+        width: 60%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+}

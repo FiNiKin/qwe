@@ -1,0 +1,51 @@
+@use "../abstracts/variables" as *;
+
+.button_wathing {
+  z-index: 1;
+  position: relative;
+  margin-top: 1.25rem;
+}
+
+.wathing {
+  background-color: $color-red;
+  padding: 3%;
+  font-family: $font-family-base;
+  color: $color-white;
+  font-size: 1.2vw;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  transition: background-color 0.3s ease;
+
+  &:hover { background-color: $color-red-hover; }
+}
+
+.arrow {
+  transition: transform 0.3s ease;
+}
+
+.wathing .arrow { width: 4%; }
+.wathing:hover .arrow { transform: translateX(0.3125rem); }
+
+.button_wathingg {
+  background-color: $color-red;
+  width: 10%;
+  height: 10%;
+  padding: 2%;
+  margin-left: 9.5%;
+  display: flex;
+  gap: 15%;
+  align-items: center;
+  transition: background-color 0.3s ease;
+
+  &:hover { background-color: $color-red-hover; }
+}
+
+.wathingg {
+  color: $color-grey-block;
+  font-family: $font-family-base;
+  font-size: 1.2vw;
+}
+
+.arroww { transition: transform 0.3s ease; }
+.button_wathingg:hover .arroww { transform: translateX(0.3125rem); }

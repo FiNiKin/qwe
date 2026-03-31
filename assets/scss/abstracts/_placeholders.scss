@@ -1,0 +1,11 @@
+@use "variables" as *;
+
+%text-base {
+  font-family: $font-family-base;
+  line-height: 1.6;
+}
+
+%link-reset {
+  color: inherit;
+  text-decoration: none;
+}

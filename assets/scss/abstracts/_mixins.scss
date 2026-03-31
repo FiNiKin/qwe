@@ -1,0 +1,37 @@
+@use "variables" as *;
+
+@mixin container {
+  width: min(100% - 2rem, #{$container-max});
+  margin-inline: auto;
+}
+
+@mixin flex-center($gap: 0) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: $gap;
+}
+
+@mixin respond-max($bp) {
+  @media (max-width: $bp) {
+    @content;
+  }
+}
+
+@mixin respond-min($bp) {
+  @media (min-width: $bp) {
+    @content;
+  }
+}
+
+@mixin button-primary {
+  background: $color-red;
+  color: $color-white;
+  border: 0;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background: $color-red-hover;
+  }
+}

@@ -1,0 +1,289 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+a{
+    text-decoration: none;
+}
+section{
+    width: 100%;
+    height: 150%;
+}
+
+.section_one{
+    position: relative;
+    overflow: hidden;
+}
+
+.nav_text{
+    font-family: "Oswald";
+    font-size: 1.2vw;
+    font-family: 600;
+    transition: 0.5s;
+}
+.nav_text:hover{
+    color: #FF0000;
+    transition: 0.5s;
+}
+.launge{
+    font-size: 2vw;
+    display: flex;
+    align-items: center;
+    font-family: "Oswald";
+    background-color: #CE0002;
+    padding: 45px;
+
+    color: white;
+        transition: 0.5s;
+}
+.launge:hover{
+    background-color: #FE0002;
+        transition: 0.5s;
+}
+nav{
+    margin-left: auto;
+    padding-left: 20px;
+    display: flex;
+    gap: 45px;
+    align-items: center;
+    
+
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    z-index: 1
+}
+.logo{
+    display: flex;
+    flex-direction: column;
+    padding-top: 50px;
+    padding-left: 100px;
+    width: 7%;
+    height: 7%;
+}
+.yellow_block {
+  position: absolute;
+  top: 0px;      
+  right: 0;
+  width: 55%;
+  height: 100%;
+  background: #ffe500;
+  z-index: 0;     
+}
+/* индикаторы страничек */
+html {
+  scroll-behavior: smooth;
+}
+
+
+
+.page-indicator {
+  position: fixed;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 10;
+}
+
+.page-indicator .dot {
+  width: 14px;
+  height: 14px;
+  background: rgb(187, 187, 187);
+  border-radius: 4px;
+  position: relative;
+  transition: all 0.3s;
+    z-index: 10;
+}
+
+.page-indicator .dot.active {
+  background: #ce0002;
+    z-index: 10;
+}
+
+/* подпись появляется только у активного */
+.page-indicator .dot.active::after {
+  content: attr(data-label);
+  position: absolute;
+  right: 120%;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #ce0002;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+  font-size: 12px;
+    z-index: 10;
+}
+.icons_stat{
+    margin-top: 70px;
+    display: grid;
+    grid-template-columns: repeat(2,380px);
+    grid-template-rows: repeat(2,380px);
+    position: relative;
+    z-index: 1;
+    margin-left: auto;
+}
+.icons{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    position: relative;
+    z-index: 1;
+}
+.icon{
+    width: 100%;
+}
+.zagolovok{
+    font-family: "Oswald";
+    font-size: 5vw;
+    position: relative;
+    z-index: 1;
+}
+.txt{
+    font-family: "Oswald";
+    font-size: 1vw;
+    font-weight: 400;
+    position: relative;
+    z-index: 1;
+}
+.stat{
+    font-family: "Oswald";
+    font-size: 44px;
+}
+.statis{
+    font-family: "Oswald";
+    color: #938700;
+    font-size: 24px;
+}
+.icn{
+    background-color: #E8D935;
+    padding: 15px;
+    width: 20%;
+}
+.main{
+
+    display: flex;
+    align-items: center;
+    margin-left: 90px;
+}
+.main_txt{
+    margin-left: 65px;
+}
+/* section2 */
+
+.yellow_block_two{
+  position: absolute;
+  left: 0;
+  width: 55%;
+  height: 100%; 
+  background: #ffe500;
+  z-index: 0;     
+  margin-top: 55px;
+}
+.yellow_block_twoo{
+  position: absolute;
+  left: 0;
+  top: 0px;
+  width: 55%;
+  height: 100%; 
+  background: #ffe500;
+  z-index: 0;     
+
+}
+.team{
+    font-family: "Oswald";
+    position: relative;
+    z-index: 1;
+    font-size:4vw;
+    font-family: 800;
+}
+.fi{
+    font-family: "Oswald";
+    font-size: 32px;
+    font-family: 800;
+}
+.bio{
+    font-family: "Oswald";
+    font-size: 15px;
+    font-family: 600;
+    color: #737373;
+}
+.my_team {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px; /* расстояние между карточками */
+    margin-top: 45px;
+    justify-content: center;
+}
+
+.cart_human {
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.cart_human:hover {
+    transform: translateY(-5px);
+}
+
+.human {
+    width: 100%;
+    max-width: 180px;
+    margin: 0 auto 15px;
+    display: block;
+}
+
+/* fotter */
+.nav_text_two{
+    font-family: "Oswald";
+    font-size: 1vw;
+    position: relative;
+    z-index: 1;
+    font-family: 600;
+    color: #7E7E7E;
+
+}
+.ink{
+    font-family: "Oswald";
+    font-size: 1vw;
+    font-family: 600;
+    color: #7E7E7E;
+}
+.icons_two{
+    position: relative;
+    z-index: 1;
+    gap: 10px;
+}
+.icon_two{
+    width: 13%;
+}
+footer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 77px;
+    padding-bottom: 10px;
+    margin-left: 15px;
+    margin-right: 15px;
+    z-index: 1;
+
+
+}
+.footer_nav{
+
+    display: flex;
+    gap: 45px;
+    align-items: center;
+}

@@ -1,0 +1,118 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+#games {
+  position: relative;
+  overflow: hidden;
+
+  .grey_block {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 40%;
+    height: 100%;
+    background: $color-grey-block;
+    z-index: 0;
+  }
+}
+
+#games .icons,
+#projects .icons {
+  position: fixed;
+  left: 6.25rem;
+  top: 10rem;
+  z-index: 1;
+}
+
+.main,
+.main_2,
+.main_3,
+.main_4 {
+  display: flex;
+  align-items: center;
+  margin-left: 5.625rem;
+  margin-top: 5%;
+}
+.main { margin-top: 0; }
+.main_txt { margin-left: 4.0625rem; }
+
+.hero {
+  position: relative;
+  z-index: 1;
+  margin-left: 25%;
+  width: 30%;
+  margin-top: 5%;
+  transition: transform 0.3s ease;
+
+  &:hover { transform: scale(1.05); }
+}
+
+#games .hero {
+  width: 20%;
+  margin-left: 25%;
+}
+
+.per3d {
+  position: relative;
+  z-index: 1;
+  margin-left: 5%;
+  width: 30%;
+  margin-right: 20%;
+  margin-bottom: 10%;
+  transition: transform 0.3s ease;
+
+  &:hover { transform: scale(1.05); }
+}
+
+.last_project {
+  display: flex;
+  align-items: center;
+}
+.last_p {
+  font-weight: 600;
+  font-size: 4.5rem;
+  font-family: $font-family-base;
+  margin-right: 30%;
+}
+.mask {
+  background-color: #d3d3d3;
+  width: 3%;
+  height: 3%;
+  padding: 0.75%;
+  margin-left: 9.5%;
+  transition: background-color 0.3s ease;
+}
+.last_project .mask:nth-of-type(2) { transform: rotate(180deg); }
+.cart_project { display: flex; }
+.sec_last_proj { margin-left: 9%; }
+.hit_last {
+  font-weight: 800;
+  font-size: 2.75rem;
+  font-family: $font-family-base;
+}
+.opis_cart_last {
+  font-weight: 300;
+  font-size: 1.5rem;
+  font-family: $font-family-base;
+}
+
+@include respond-max($bp-tablet) {
+  .zagolovok { font-size: 6vw; }
+  .txt { font-size: 2vw; }
+  .main, .main_2, .main_3, .main_4 {
+    flex-direction: column;
+    margin-left: 1.25rem;
+    text-align: center;
+  }
+  .main_txt { margin-left: 0; margin-top: 1.25rem; }
+  .hero, .per3d {
+    width: 60%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .project_cart { width: 60%; }
+}
+
+@include respond-max($bp-phone) {
+  .hero, .per3d { width: 80%; margin: 2rem auto 0; }
+}

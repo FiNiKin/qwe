@@ -1,0 +1,119 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.icons {
+  position: fixed;
+  left: 6.25rem;
+  top: 10rem;
+  z-index: 1;
+}
+
+.container {
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem;
+}
+
+.news-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 2.5rem;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.875rem;
+}
+
+.news-card {
+  border: 1px solid #eee;
+  background: $color-white;
+  transition: 0.3s;
+  cursor: pointer;
+
+  &:hover, &.active { border: 2px solid #1e6bff; }
+}
+
+.news-card img { width: 100%; display: block; }
+.news-content { padding: 1.25rem; }
+.news-date {
+  display: block;
+  font-size: 0.75rem;
+  color: #999;
+  margin-bottom: 0.625rem;
+}
+
+.news-card h3 { font-size: 1.125rem; margin-bottom: 0.625rem; }
+.news-card p { font-size: 0.875rem; line-height: 1.5; color: #555; }
+
+.more_news { background-color: $color-red; width: 10rem; }
+.more-btn { color: $color-white; }
+.more-btn:hover { opacity: 0.85; }
+
+.wathing {
+  background-color: $color-red;
+  padding: 3%;
+  font-family: $font-family-base;
+  color: $color-white;
+  font-size: 1.2vw;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  transition: background-color 0.3s ease;
+
+  &:hover { background-color: $color-red-hover; }
+}
+
+.statis {
+  background-color: $color-red;
+  padding: 3%;
+  font-family: $font-family-base;
+  color: $color-white;
+  font-size: 1.2vw;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  transition: background-color 0.3s ease;
+
+  &:hover { background-color: $color-red-hover; }
+}
+
+.button_statis { z-index: 1; position: relative; margin-top: 1.25rem; }
+.button_wathingg { margin-top: 5rem; }
+
+.news-arrow {
+  display: inline-block;
+  margin-top: 1.25rem;
+  width: 1.875rem;
+  height: 2px;
+  background: #e00000;
+  position: relative;
+}
+
+.news-arrow::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: -0.25rem;
+  width: 0.625rem;
+  height: 0.625rem;
+  border-right: 2px solid #e00000;
+  border-bottom: 2px solid #e00000;
+  transform: rotate(-45deg);
+}
+
+.news-card:hover .news-arrow { width: 2.8125rem; transition: 0.3s; }
+
+@include respond-max(56.25rem) {
+  .news-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@include respond-max(37.5rem) {
+  .news-grid { grid-template-columns: 1fr; }
+}
+
+@include respond-max($bp-phone) {
+  .news-title { font-size: 2rem; }
+  .container { padding: 1.5rem 1rem; }
+}

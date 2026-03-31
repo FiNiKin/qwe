@@ -1,0 +1,404 @@
+/* ===== СБРОС СТИЛЕЙ ===== */
+* {
+  margin: 0;
+  padding: 0;
+
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ===== ОСНОВНЫЕ СТИЛИ ===== */
+body {
+  font-family: "Oswald", sans-serif;
+  line-height: 1.6;
+}
+
+/* ===== ЗАГОЛОВКИ ===== */
+.zagolovok {
+  font-family: "Oswald", sans-serif;
+  font-size: 4vw;
+  position: relative;
+  z-index: 1;
+  font-weight: 700;
+}
+
+.txt {
+  font-family: "Oswald", sans-serif;
+  font-size: 1.2vw;
+  font-weight: 400;
+  position: relative;
+  z-index: 1;
+}
+
+/* ===== НАВИГАЦИЯ ===== */
+header {
+  display: flex;
+  justify-content: space-around;
+  position: relative;
+  z-index: 1;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  padding-top: 50px;
+  padding-left: 100px;
+  width: 7%;
+  height: 7%;
+}
+
+nav {
+  margin-left: auto;
+  padding-left: 20px;
+  display: flex;
+  gap: 45px;
+  align-items: center;
+}
+
+.nav_text {
+  font-family: "Oswald", sans-serif;
+  font-size: 1.2vw;
+  font-weight: 600;
+  transition: color 0.5s ease;
+}
+
+.nav_text:hover {
+  color: #ff0000;
+}
+
+.launge {
+  font-size: 2vw;
+  display: flex;
+  align-items: center;
+  font-family: "Oswald", sans-serif;
+  background-color: #ce0002;
+  padding: 45px;
+  color: white;
+  transition: background-color 0.5s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.launge:hover {
+  background-color: #fe0002;
+}
+
+/* ===== ОСНОВНЫЕ СЕКЦИИ ===== */
+main {
+  position: relative;
+}
+
+.main,
+.main_2,
+.main_3,
+.main_4 {
+  display: flex;
+  align-items: center;
+  margin-left: 90px;
+  margin-top: 5%;
+}
+
+.main {
+  margin-top: 0;
+}
+
+.main_txt {
+  margin-left: 65px;
+}
+
+/* ===== ИЗОБРАЖЕНИЯ ===== */
+.hero {
+  position: relative;
+  z-index: 1;
+  margin-left: 25%;
+  width: 30%;
+  margin-top: 5%;
+}
+
+.per3d {
+  position: relative;
+  z-index: 1;
+  margin-left: 5%;
+  width: 30%;
+  margin-right: 20%;
+  margin-bottom: 10%;
+}
+
+/* ===== СОЦИАЛЬНЫЕ СЕТИ ===== */
+.icons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: fixed;
+  z-index: 1;
+}
+
+.icon {
+  width: 32px;
+  height: 32px;
+  transition: transform 0.3s ease;
+}
+
+.icon:hover {
+  transform: scale(1.1);
+}
+
+/* ===== КНОПКИ ===== */
+.button_wathing {
+  z-index: 1;
+  position: relative;
+  margin-top: 20px;
+}
+
+.wathing {
+  background-color: #ce0002;
+  padding: 3%;
+  font-family: "Oswald", sans-serif;
+  color: white;
+  font-size: 1.2vw;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.wathing:hover {
+  background-color: #fe0002;
+}
+
+.arrow {
+  width: 4%;
+  transition: transform 0.3s ease;
+}
+
+.wathing:hover .arrow {
+  transform: translateX(5px);
+}
+
+.button_wathingg {
+  background-color: #ce0002;
+  width: 10%;
+  height: 10%;
+  padding: 2%;
+  margin-left: 9.5%;
+  display: flex;
+  gap: 15%;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+
+.button_wathingg:hover {
+  background-color: #fe0002;
+}
+
+.wathingg {
+  color: #d3d1e9;
+  font-family: "Oswald", sans-serif;
+  font-size: 1.2vw;
+}
+
+.arroww {
+  transition: transform 0.3s ease;
+}
+
+.button_wathingg:hover .arroww {
+  transform: translateX(5px);
+}
+
+/* ===== ФОНОВЫЕ БЛОКИ ===== */
+.grey_block {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 55%;
+  height: 85%;
+  background: #d3d1e9;
+  z-index: 0;
+}
+
+/* ===== ИНДИКАТОРЫ СТРАНИЦ ===== */
+.page-indicator {
+  position: fixed;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 10;
+}
+
+.page-indicator .dot {
+  width: 14px;
+  height: 14px;
+  background: rgb(187, 187, 187);
+  border-radius: 4px;
+  position: relative;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.page-indicator .dot.active {
+  background: #ce0002;
+}
+
+.page-indicator .dot.active::after {
+  content: attr(data-label);
+  position: absolute;
+  right: 120%;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #ce0002;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+  font-size: 12px;
+  z-index: 10;
+}
+
+/* ===== ДОПОЛНИТЕЛЬНЫЕ СТИЛИ ===== */
+.stat {
+  font-family: "Oswald", sans-serif;
+  font-size: 44px;
+}
+
+.statis {
+  font-family: "Oswald", sans-serif;
+  color: #938700;
+  font-size: 24px;
+}
+
+.icn {
+  background-color: #e8d935;
+  padding: 15px;
+}
+
+.team {
+  font-family: "Oswald", sans-serif;
+  position: relative;
+  z-index: 1;
+  font-size: 72px;
+  font-weight: 800;
+}
+
+.fi {
+  font-family: "Oswald", sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.bio {
+  font-family: "Oswald", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #737373;
+}
+
+.my_team {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(4, 260px);
+  gap: 100px;
+  margin-top: 45px;
+}
+
+.main_two {
+  display: flex;
+  align-items: center;
+  padding-top: 170px;
+  margin-left: 90px;
+  margin-bottom: 150px;
+}
+
+.mainis {
+  margin-left: 100px;
+}
+
+.cart_human {
+  width: 342px;
+}
+
+.black {
+  color: black;
+}
+
+/* ===== АДАПТИВНОСТЬ ===== */
+@media (max-width: 768px) {
+  .zagolovok {
+    font-size: 6vw;
+  }
+
+  .txt {
+    font-size: 2vw;
+  }
+
+  .nav_text {
+    font-size: 2vw;
+  }
+
+  .main,
+  .main_2,
+  .main_3,
+  .main_4 {
+    flex-direction: column;
+    margin-left: 20px;
+    text-align: center;
+  }
+
+  .main_txt {
+    margin-left: 0;
+    margin-top: 20px;
+  }
+
+  .hero,
+  .per3d {
+    width: 60%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+.project_cart {
+  width: 60%;
+}
+.last_project {
+  display: flex;
+  align-items: center;
+}
+.last_p {
+  font-weight: 600;
+  font-size: 72px;
+  font-family: "Oswald", sans-serif;
+  margin-right: 30%;
+}
+.mask {
+  background-color: #d3d3d3;
+  width: 3%;
+  height: 3%;
+  padding: 0.75%;
+  margin-left: 9.5%;
+  transition: background-color 0.3s ease;
+}
+
+.last_project .mask:nth-of-type(2) {
+  transform: rotate(180deg);
+}
+.cart_project {
+  display: flex;
+}
+.sec_last_proj {
+  margin-left: 9%;
+}
+.hit_last {
+  font-weight: 800;
+  font-size: 44px;
+  font-family: "Oswald", sans-serif;
+}
+.opis_cart_last {
+  font-weight: 300;
+  font-size: 24px;
+  font-family: "Oswald", sans-serif;
+}

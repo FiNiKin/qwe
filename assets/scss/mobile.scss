@@ -1,0 +1,151 @@
+@use "abstracts/variables" as *;
+@use "abstracts/mixins" as *;
+@use "abstracts/placeholders" as *;
+
+%mobile-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+@include respond-max($bp-phone) {
+  header {
+    @extend %mobile-stack;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .logo {
+    padding: 0;
+    width: auto;
+    height: auto;
+  }
+
+  .header_nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    padding: 0;
+    margin-left: 0;
+  }
+
+  .nav_text {
+    font-size: 0.875rem;
+  }
+
+  .launge {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+
+  footer {
+    @extend %mobile-stack;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+    padding-top: 2rem;
+  }
+
+  .footer_nav {
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .icons,
+  .icons_two {
+    position: static;
+    flex-direction: row;
+    justify-content: center;
+    width: auto;
+  }
+
+  .icon,
+  .icon_two {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .main {
+    flex-direction: column;
+    margin-left: 0;
+    padding: 0 1rem;
+  }
+
+  .main_text {
+    font-size: 2rem;
+    padding-left: 0;
+    margin-top: 2rem;
+  }
+
+  .unicorn {
+    width: 85%;
+    margin: 2rem auto 0;
+  }
+
+  .yellow_block {
+    width: 100%;
+    height: 60%;
+  }
+
+  .icons_stat {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    margin-left: 0;
+    gap: 1.5rem;
+  }
+
+  .txt {
+    font-size: 1rem;
+  }
+
+  .zagolovok {
+    font-size: 2.25rem;
+  }
+
+  .main_two {
+    flex-direction: column;
+    margin-left: 0;
+    padding: 2rem 1rem 4rem;
+    text-align: left;
+  }
+
+  .mainis {
+    margin-left: 0;
+  }
+
+  .hero,
+  .per3d {
+    width: 80%;
+    margin: 2rem auto 0;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+
+  .square {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 1;
+  }
+
+  .containerr {
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+
+  .news-title {
+    font-size: 2rem;
+  }
+
+  .container {
+    padding: 1.5rem 1rem;
+  }
+
+  .contacts {
+    padding: 2rem 1rem;
+  }
+}

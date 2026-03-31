@@ -1,0 +1,92 @@
+/* ===== СТИЛИ ФУТЕРА ===== */
+
+/* ===== НАВИГАЦИЯ В ФУТЕРЕ ===== */
+.nav_text_two,
+.footer__link {
+    font-family: "Oswald", sans-serif;
+    font-size: 1vw;
+    position: relative;
+    z-index: 1;
+    font-weight: 600;
+    color: #7E7E7E;
+    transition: color 0.3s ease;
+}
+
+.nav_text_two:hover,
+.footer__link:hover {
+    color: #FF0000;
+}
+
+.ink,
+.footer__copy {
+    font-family: "Oswald", sans-serif;
+    font-size: 1vw;
+    font-weight: 600;
+    color: #7E7E7E;
+}
+
+/* ===== СОЦИАЛЬНЫЕ СЕТИ В ФУТЕРЕ ===== */
+.icons_two,
+.footer__social {
+    position: relative;
+    z-index: 1;
+    height: 15%;
+    display: flex;
+    gap: 10px;
+}
+
+.icon_two,
+.footer__social-icon {
+    width: 13%;
+    transition: transform 0.3s ease;
+}
+
+.icon_two:hover,
+.footer__social-icon:hover {
+    transform: scale(1.1);
+}
+
+/* ===== ОСНОВНОЙ ФУТЕР ===== */
+footer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 12%;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.footer_nav,
+.footer__nav {
+    display: flex;
+    gap: 45px;
+    align-items: center;
+}
+
+/* ===== АДАПТИВНОСТЬ ===== */
+@media (max-width: 768px) {
+    .nav_text_two {
+        font-size: 2vw;
+    }
+    
+    .ink {
+        font-size: 2vw;
+    }
+    
+    footer {
+        flex-direction: column;
+        gap: 20px;
+        padding-top: 5%;
+    }
+    
+    .footer_nav {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .icons_two {
+        gap: 15px;
+    }
+}
